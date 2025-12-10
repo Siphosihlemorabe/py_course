@@ -1,0 +1,48 @@
+# Pseudocode Template for String Challenges
+
+**Challenge Name:** _______________________________
+
+**Problem Description:**  
+Write a brief description of what this function or program should do.
+
+---
+
+## Step 1: Understand the Input
+- What is the input? (Type, constraints, examples)
+- Example inputs: _______________________________
+
+---
+
+## Step 2: Understand the Output
+- What should the function return or print?
+- Example outputs: _______________________________
+
+---
+
+## Step 3: Plan the Steps (Pseudocode)
+- Break down the problem into small steps.
+- Use simple, plain-language instructions.
+- Example format:
+
+1. Start function with input parameter(s)
+2. Clean or prepare the input if needed
+3. Loop through the characters/words/items
+4. Apply necessary conditions or transformations
+5. Store results in a variable or list
+6. Return or print the final result
+
+---
+
+## Step 4: Optional Extra Features / Edge Cases
+- Consider:
+  - Empty input
+  - Special characters
+  - Numbers in the string
+  - Capitalization
+
+---
+
+## Step 5: Notes / Hints
+- Methods to consider: ____________________________
+- Python modules: ________________________________
+- Any tricky parts: _______________________________

@@ -1,0 +1,79 @@
+Lesson: Python String Methods and the string Module
+
+1. Basic String Methods
+
+- str.lower()
+  Converts all characters in a string to lowercase.
+  Example: 'HELLO'.lower()  # 'hello'
+
+- str.upper()
+  Converts all characters in a string to uppercase.
+  Example: 'hello'.upper()  # 'HELLO'
+
+- str.capitalize()
+  Capitalizes the first character of the string.
+  Example: 'hello world'.capitalize()  # 'Hello world'
+
+- str.title()
+  Capitalizes the first character of each word.
+  Example: 'hello world'.title()  # 'Hello World'
+
+- str.strip()
+  Removes leading and trailing whitespace.
+  Example: '   hello   '.strip()  # 'hello'
+
+- str.split()
+  Splits a string into a list of words using a separator (default is space).
+  Example: 'a b c'.split()  # ['a', 'b', 'c']
+
+- str.join()
+  Joins a list of strings into a single string with a separator.
+  Example: '-'.join(['a', 'b', 'c'])  # 'a-b-c'
+
+- str.isupper() and str.islower()
+  Check if a character (or string) is uppercase or lowercase.
+  Example: 'A'.isupper()  # True
+           'a'.islower()  # True
+
+- str.isdigit()
+  Check if a character (or string) is a digit.
+  Example: '5'.isdigit()  # True
+           'a'.isdigit()  # False
+
+- str.count()
+  Count occurrences of a substring in a string.
+  Example: 'hello'.count('l')  # 2
+
+- Slicing
+  Access or manipulate parts of a string using indices.
+  Example: 'hello'[1:4]  # 'ell'
+           'hello'[::-1]  # 'olleh' (reversed)
+
+2. The string Module
+
+Python provides a built-in string module with useful constants:
+
+- string.punctuation
+  All punctuation characters.
+  Example:
+    import string
+    string.punctuation
+    # '!"#$%&\'()*+,-./:;<=>?@[\\]^_`{|}~'
+
+- string.ascii_letters
+  All ASCII letters (uppercase and lowercase).
+  Example: string.ascii_letters
+           # 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'
+
+- string.digits
+  All decimal digit characters.
+  Example: string.digits  # '0123456789'
+
+- How to use string constants
+  Combine with loops or comprehensions to filter characters or check membership.
+  Example: [c for c in s if c in string.digits]  # extract digits
+
+3. Summary
+- Use string methods to transform, check, and manipulate strings.
+- Use the string module for constants like punctuation, digits, or letters.
+- Combining these tools allows you to solve many string manipulation problems efficiently.

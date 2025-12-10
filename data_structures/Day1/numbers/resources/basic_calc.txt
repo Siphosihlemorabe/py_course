@@ -1,0 +1,40 @@
+A docstring is a special multi-line string placed at the start of a function to explain:
+
+What the function does
+
+What its parameters are (and their data types)
+
+What it returns
+
+It helps other developers — and your future self — quickly understand your code.
+
+Example of good docstring
+
+def add(a: int, b: int) -> int:
+    """
+    Adds two integers.
+
+    Parameters:
+        a (int): The first number.
+        b (int): The second number.
+
+    Returns:
+        int: The sum of a and b.
+    """
+    return a + b
+
+Why documenting your code is important
+
+Documenting your code:
+
+Makes your code easier to understand
+
+Helps others use your functions correctly
+
+Helps you when you come back after weeks/months
+
+Makes your code more professional
+
+Prevents mistakes (because you think clearly about inputs and outputs)
+
+Good documentation is a sign of a good developer.

@@ -1,0 +1,53 @@
+What does 'Hello World'.upper() return?
+a) 'hello world'
+b) 'HELLO WORLD'
+c) 'Hello World'
+d) 'HELLO world'
+
+Which of the following will remove all whitespace from the beginning and end of a string?
+a) strip()
+b) trim()
+c) replace(" ", "")
+d) split()
+
+What does string.punctuation contain?
+a) All letters
+b) All digits
+c) All punctuation characters
+d) All whitespace
+
+Which method checks if a string starts with a specific substring?
+a) startswith()
+b) startswithwith()
+c) startswith_sub()
+d) start()
+
+What will 'Python'.replace('P', 'J') return?
+a) 'Jython'
+b) 'Python'
+c) 'JythonP'
+d) 'ython'
+
+Part B: Short Answer (2 points each)
+
+Write a Python expression to extract only the digits from the string "abc123xyz456".
+
+Using the string module, how can you check if a character is a letter?
+
+Given the string " Python ", write a method to remove the extra spaces at the start and end.
+
+How do you convert "hello world" so that the first letter of each word is uppercase?
+
+What method would you use to split a string "a,b,c,d" into a list of elements using the comma as a separator?
+
+Part C: Coding Exercises (5 points each)
+
+Write a function count_uppercase(s) that returns the number of uppercase letters in a string.
+
+Write a function remove_punctuation(s) that removes all punctuation characters from a string.
+
+Write a function normalize_whitespace(s) that removes extra spaces and ensures only one space between words.
+
+Write a function is_palindrome(s) that returns True if a string is a palindrome (ignore punctuation and case), else False.
+
+Write a function turn_num_to_letters(num) that converts numbers 1–26 to uppercase letters (1 → 'A', 26 → 'Z').
